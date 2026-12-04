@@ -11,18 +11,32 @@ data_pack:
     - src
   filter:
     block:
+      # Visible advancements
       - namespace: ^minecraft$
         path: ^advancement/(?!recipes/).*
+      # Repair item recipe
       - namespace: ^minecraft$
         path: ^recipe/repair_item\.json$
+      # Name tag recipe
       - namespace: ^minecraft$
         path: ^recipe/name_tag\.json$
       - namespace: ^minecraft$
         path: ^advancement/recipes/tools/name_tag\.json$
+      # Ender chest recipe
       - namespace: ^minecraft$
         path: ^recipe/ender_chest\.json$
       - namespace: ^minecraft$
         path: ^advancement/recipes/decorations/ender_chest\.json$
+      # Netherite upgrade cloning recipe
+      - namespace: ^minecraft$
+        path: ^recipe/netherite_upgrade_smithing_template\.json$
+      - namespace: ^minecraft$
+        path: ^advancement/recipes/misc/netherite_upgrade_smithing_template\.json$
+      # Netherite upgrade smithing recipe
+      - namespace: ^minecraft$
+        path: ^recipe/netherite_\w+_smithing\.json$
+      - namespace: ^minecraft$
+        path: ^advancement/recipes/\w+/netherite_\w+_smithing\.json$
 
 resource_pack:
   name: cc3-sdk
