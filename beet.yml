@@ -8,6 +8,7 @@ data_pack:
     - dependencies/al-cat.zip
     - dependencies/al-dialog.zip
     - dependencies/al-fwb.zip
+    - dependencies/al-lootutil.zip
     - src
   filter:
     block:
