@@ -85,6 +85,29 @@ text.cc3.resourcepack.lang_info: |-
 
 text.cc3.death_tax_exempt.boss: You were not affected by death penalty because you died in a boss fight.
 
+# area titles
+text.cc3.area_1: Wʜɪᴛᴇ Wᴏᴏʟ
+text.cc3.area_2: Oʀᴀɴɢᴇ Wᴏᴏʟ
+text.cc3.area_3: Mᴀɢᴇɴᴛᴀ Wᴏᴏʟ
+text.cc3.area_4: Lɪɢʜᴛ Bʟᴜᴇ Wᴏᴏʟ
+text.cc3.area_5: Yᴇʟʟᴏᴡ Wᴏᴏʟ
+text.cc3.area_6: Lɪᴍᴇ Wᴏᴏʟ
+text.cc3.area_7: Pɪɴᴋ Wᴏᴏʟ
+text.cc3.area_8: Gʀᴀʏ Wᴏᴏʟ
+text.cc3.area_9: Lɪɢʜᴛ Gʀᴀʏ Wᴏᴏʟ
+text.cc3.area_10: Cʏᴀɴ Wᴏᴏʟ
+text.cc3.area_11: Pᴜʀᴘʟᴇ Wᴏᴏʟ
+text.cc3.area_12: Bʟᴜᴇ Wᴏᴏʟ
+text.cc3.area_13: Bʀᴏᴡɴ Wᴏᴏʟ
+text.cc3.area_14: Gʀᴇᴇɴ Wᴏᴏʟ
+text.cc3.area_15: Rᴇᴅ Wᴏᴏʟ
+text.cc3.area_16: Bʟᴀᴄᴋ Wᴏᴏʟ
+text.cc3.area_mon: Mᴏɴᴜᴍᴇɴᴛ
+
+text.cc3.area_1.name: ''
+# 1: regular; 2: bold
+fmt.cc3.area_title: '%2$s'
+
 item.cc3.black_bone: Black Bone
 item.cc3.golden_apple: Unenchanted Golden Apple
 

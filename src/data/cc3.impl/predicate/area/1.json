@@ -1,0 +1,10 @@
+{
+  "type": "location_check",
+  "predicate": {
+    "position": {
+      "x": {"min": 64, "max": 80},
+      "y": {"min": 105, "max": 130},
+      "z": {"min": -32, "max": -16}
+    }
+  }
+}

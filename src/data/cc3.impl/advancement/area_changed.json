@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "id_mismatch": {
+      "trigger": "location",
+      "conditions": {
+        "player": {
+          "type": "inverted",
+          "term": {
+            "type": "int_value_check",
+            "value": "cc3.impl:player/area_id",
+            "test": "cc3.impl:player/last_area_id"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "cc3.impl:player/handle_area_changed"
+  }
+}

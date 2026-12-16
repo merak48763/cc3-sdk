@@ -1,9 +1,12 @@
 function cc3.impl:load/set_game_rules
 function cc3.impl:load/dialog
+function cc3.impl:load/rodata
 
 # unset: discarded entity
 # set: related to a teleporter
 scoreboard objectives add cc3.teleporter_id dummy
+
+scoreboard objectives add cc3.last_area_id dummy
 
 scoreboard objectives add cc3.stats.deaths custom:deaths {translate: "text.cc3.stats.deaths"}
 scoreboard objectives add cc3.stats.mob_kills custom:mob_kills {translate: "text.cc3.stats.mob_kills"}

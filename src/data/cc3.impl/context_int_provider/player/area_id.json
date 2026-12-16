@@ -1,0 +1,70 @@
+{
+  "type": "number_dispatcher",
+  "cases": [
+    {
+      "condition": "cc3.impl:area/1",
+      "value": 1
+    },
+    {
+      "condition": "cc3.impl:area/2",
+      "value": 2
+    },
+    {
+      "condition": "cc3.impl:area/3",
+      "value": 3
+    },
+    {
+      "condition": "cc3.impl:area/4",
+      "value": 4
+    },
+    {
+      "condition": "cc3.impl:area/5",
+      "value": 5
+    },
+    {
+      "condition": "cc3.impl:area/6",
+      "value": 6
+    },
+    {
+      "condition": "cc3.impl:area/7",
+      "value": 7
+    },
+    {
+      "condition": "cc3.impl:area/8",
+      "value": 8
+    },
+    {
+      "condition": "cc3.impl:area/9",
+      "value": 9
+    },
+    {
+      "condition": "cc3.impl:area/10",
+      "value": 10
+    },
+    {
+      "condition": "cc3.impl:area/11",
+      "value": 11
+    },
+    {
+      "condition": "cc3.impl:area/12",
+      "value": 12
+    },
+    {
+      "condition": "cc3.impl:area/13",
+      "value": 13
+    },
+    {
+      "condition": "cc3.impl:area/14",
+      "value": 14
+    },
+    {
+      "condition": "cc3.impl:area/15",
+      "value": 15
+    },
+    {
+      "condition": "cc3.impl:area/16",
+      "value": 16
+    }
+  ],
+  "default": 0
+}

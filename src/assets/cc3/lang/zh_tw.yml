@@ -68,6 +68,27 @@ text.cc3.resourcepack.lang: 繁體中文 (台灣)
 
 text.cc3.death_tax_exempt.boss: 因為在boss戰中死亡，所以不受死亡懲罰影響。
 
+text.cc3.area_1: 白色羊毛
+text.cc3.area_2: 橙色羊毛
+text.cc3.area_3: 洋紅色羊毛
+text.cc3.area_4: 淺藍色羊毛
+text.cc3.area_5: 黃色羊毛
+text.cc3.area_6: 淺綠色羊毛
+text.cc3.area_7: 粉紅色羊毛
+text.cc3.area_8: 灰色羊毛
+text.cc3.area_9: 淺灰色羊毛
+text.cc3.area_10: 青色羊毛
+text.cc3.area_11: 紫色羊毛
+text.cc3.area_12: 藍色羊毛
+text.cc3.area_13: 棕色羊毛
+text.cc3.area_14: 綠色羊毛
+text.cc3.area_15: 紅色羊毛
+text.cc3.area_16: 黑色羊毛
+text.cc3.area_mon: 紀念碑
+
+# text.cc3.area_1.name: ''
+fmt.cc3.area_title: '%1$s'
+
 item.cc3.black_bone: 黑骨頭
 item.cc3.golden_apple: 未附魔金蘋果
 

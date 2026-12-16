@@ -1,6 +1,7 @@
+use ::java::data::dialog::Button
 use ::java::util::text::Text
 use ::java::util::text::TextObject
-use ::java::data::dialog::Button
+type FireworkExplosion = ::java::world::component::item::Explosion
 
 type NonTrivialText = (
   TextObject |
@@ -25,6 +26,18 @@ enum(int) DeathStatsLocation {
   TabList = 2,
 }
 
+dispatch minecraft:storage[cc3:rodata] to struct {
+  area_titles?: struct {
+    [#[integer(min=1)] string]: struct AreaTitle {
+      title: Text,
+      subtitle: Text,
+    },
+  },
+  firework_explosions?: struct {
+    [#[integer(min=1, max=16)] string]: [FireworkExplosion] @ 0..256,
+  },
+}
+
 dispatch minecraft:storage[cc3:teleporter] to struct {
   teleporters?: [TeleporterData],
   iter?: struct {
@@ -46,11 +59,17 @@ struct BlockPos {
   z: int,
 }
 
+// Numeric variables
 dispatch minecraft:storage[cc3:var] to struct {
   difficulty?: int @ 0..3,
   pvp?: int @ 0..1,
   counter?: int @ 0..,
   length?: int @ 0..,
+}
+
+// Other temp data
+dispatch minecraft:storage[cc3:temp] to struct {
+  area_title?: AreaTitle,
 }
 
 dispatch minecraft:storage[cc3:macro] to struct {
@@ -77,6 +96,9 @@ dispatch minecraft:storage[cc3:macro] to struct {
   },
   list_access?: struct {
     index?: int,
+  },
+  area_changed?: struct {
+    area_id?: int,
   },
 }
 

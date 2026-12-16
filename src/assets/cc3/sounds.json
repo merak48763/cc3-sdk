@@ -4,5 +4,13 @@
       "block/enchantment_table/enchant2"
     ],
     "subtitle": "subtitles.cc3.teleporter.unlock"
+  },
+  "ui.area_title": {
+    "sounds": [
+      {
+        "name": "cc3:trial_omen_stereo",
+        "pitch": 0.5
+      }
+    ]
   }
 }
