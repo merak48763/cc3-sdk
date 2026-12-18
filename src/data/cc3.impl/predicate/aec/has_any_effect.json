@@ -1,0 +1,13 @@
+{
+  "type": "entity_properties",
+  "entity": "this",
+  "predicate": {
+    "predicates": {
+      "potion_contents": {
+        "effects": {
+          "size": {"min": 1}
+        }
+      }
+    }
+  }
+}
